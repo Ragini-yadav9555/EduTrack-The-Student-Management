@@ -6,6 +6,8 @@ import connectToDB from "./config/db/connectDB.js";
 const app = express();
 connectToDB();
 
+app.use(express.json());
+
 app.get("/", (req, res) => {
   res.send({
     success: true,
