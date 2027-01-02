@@ -1,11 +1,17 @@
 import express from "express";
 import dotenv from "dotenv";
 dotenv.config();
+import cors from "cors";
 import studentRoutes from "./routes/studentRoutes.js";
 import connectToDB from "./config/db/connectDB.js";
 const app = express();
 connectToDB();
 
+app.use(
+  cors({
+    origin: process.env.MODE == "development" ? true : process.env.FRONTEND_URL,
+  }),
+);
 app.use(express.json());
 
 app.get("/", (req, res) => {

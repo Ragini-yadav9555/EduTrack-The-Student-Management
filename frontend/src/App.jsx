@@ -1,15 +1,13 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import Header from "./components/Header";
-import Footer from "./components/Footer";
+
+import Students from "./pages/Students";
 
 function App() {
   return (
     <BrowserRouter>
-      <Header />
       <Routes>
-        <Route path="/home" element={<h1>Hello</h1>} />
+        <Route path="/" element={<Students />} />
       </Routes>
-      <Footer />
     </BrowserRouter>
   );
 }

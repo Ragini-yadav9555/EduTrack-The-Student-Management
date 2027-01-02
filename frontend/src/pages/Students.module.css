@@ -1,0 +1,182 @@
+.outer {
+  height: 100px;
+  width: 98%;
+  background-color: #d5d6fd;
+  margin: 12px;
+  border-radius: 8px;
+}
+
+.outer > .main {
+  text-align: center;
+  padding: 25px 0px;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.add {
+  height: 150px;
+  width: 98%;
+  margin: 12px;
+  border: 2px solid #d5d6fd;
+  border-radius: 8px;
+  margin-top: 20px;
+  /* box-shadow: 0px 0px 4px #232325; */
+}
+
+.add > .addStudent {
+  padding: 10px;
+}
+
+.field > form > input,
+.fieldSelect {
+  height: 50px;
+  width: 250px;
+  border-radius: 4px;
+  border: 2px solid #d5d6fd;
+  margin: 10px;
+  padding: 10px;
+  font-size: 18px;
+  outline: none;
+}
+
+.field > form > button {
+  height: 50px;
+  width: 120px;
+  background-color: #d5d6fd;
+  border: none;
+  border-radius: 4px;
+  margin-left: 10px;
+  font-weight: bold;
+  /* color: #fff; */
+  font-size: 18px;
+}
+
+.search {
+  height: 100px;
+  width: 98%;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+.search_icon > input {
+  height: 30px;
+  width: 400px;
+  border-radius: 4px;
+  border: 2px solid #d5d6fd;
+  margin: 10px;
+  padding: 10px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+}
+
+.search_icon {
+  border: 2px solid #d5d6fd;
+  height: 50px;
+  border-radius: 6px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.select {
+  position: absolute;
+  right: 12px;
+}
+
+.select > select {
+  border: 2px solid #d5d6fd;
+  height: 50px;
+  width: 180px;
+  border-radius: 6px;
+  padding: 5px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.data {
+  min-height: 200px;
+  width: 98%;
+  margin: 12px;
+  /* border: 2px solid #d5d6fd; */
+  border-radius: 8px;
+}
+
+.row {
+  border: 2px solid #d5d6fd;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #d5d6fd;
+}
+
+.table > thead > tr > th {
+  height: 50px;
+  background-color: #f4f4f7;
+  border: 2px solid #d5d6fd;
+  text-align: start;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.table > tbody > tr > td {
+  height: 50px;
+  width: 20%;
+  /* background-color: #f4f4f7; */
+  border: 2px solid #d5d6fd;
+  text-align: start;
+  padding: 10px;
+}
+
+.table > tbody > tr > td > .edit {
+  height: 30px;
+  width: 50px;
+  padding: 5px;
+  background-color: forestgreen;
+  border: none;
+  border-radius: 2px;
+  margin-right: 15px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.table > tbody > tr > td > .delete {
+  height: 30px;
+  width: 70px;
+  padding: 5px;
+  background-color: #f04952;
+  border: none;
+  border-radius: 2px;
+  margin-right: 15px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.inpUpdate {
+  height: 40px;
+  width: 200px;
+  border-radius: 4px;
+  border: 2px solid #d5d6fd;
+  margin: 10px;
+  padding: 10px;
+  font-size: 18px;
+  outline: none;
+}
+
+.table > tbody > tr > td > .save {
+  height: 40px;
+  width: 180px;
+  padding: 5px;
+  background-color: forestgreen;
+  border: none;
+  border-radius: 2px;
+  margin-right: 15px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+}

@@ -1,22 +1,47 @@
 import studentModel from "../model/studentModel.js";
 
 async function addStudent(req, res) {
-  const { name, email, age, course } = req.body;
+  try {
+    const { name, email, age, course } = req.body;
 
-  const newStudent = new studentModel({
-    name,
-    email,
-    age,
-    course,
-  });
+    if (!name || !email || !age || !course) {
+      return res.status(400).send({
+        success: false,
+        message: "All fields are required",
+      });
+    }
 
-  const studentData = await newStudent.save();
+    const student = await studentModel.findOne({ email: email });
 
-  return res.send({
-    success: true,
-    message: "Student Added Successfully...",
-    data: studentData,
-  });
+    if (student) {
+      return res.status(400).send({
+        success: false,
+        message: "Email Already registered",
+      });
+    }
+
+    const newStudent = new studentModel({
+      name,
+      email,
+      age,
+      course,
+    });
+
+    const studentData = await newStudent.save();
+
+    return res.send({
+      success: true,
+      message: "Student Added Successfully...",
+      data: studentData,
+    });
+  } catch (err) {
+    console.log("ERROR : ", err.message);
+
+    return res.status(500).send({
+      success: false,
+      message: "Something went wrong!!!",
+    });
+  }
 }
 
 async function deleteStudent(req, res) {
